@@ -1,2 +1,3 @@
-# Redemp-videos-claude
-Videos hechos por claude
+# Videos de REDEMP
+
+Videos terminados para publicar en Instagram (@redemp.paredones).
